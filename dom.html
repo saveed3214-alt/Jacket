@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>textContent vs innerHTML</title>
+</head>
+<body>
+  <div id="demo">
+    <p>Hello <b>World</b></p>
+  </div>
+
+  <button onclick="showTextContent()">Show textContent</button>
+  <button onclick="showInnerHTML()">Show innerHTML</button>
+  <button onclick="changeTextContent()">Change with textContent</button>
+  <button onclick="changeInnerHTML()">Change with innerHTML</button>
+
+  <script>
+    function showTextContent() {
+      let demo = document.getElementById("demo");
+      alert(demo.textContent);  
+      // Shows only the text: "Hello World"
+    }
+
+    function showInnerHTML() {
+      let demo = document.getElementById("demo");
+      alert(demo.innerHTML);  
+      // Shows HTML tags too: "<p>Hello <b>World</b></p>"
+    }
+
+    function changeTextContent() {
+      let demo = document.getElementById("demo");
+     alert(demo.textContent = "New <i>content</i> here!")
+      // Sets plain text, tags won’t work
+      // Output: New <i>content</i> here!
+    }
+
+    function changeInnerHTML() {
+      let demo = document.getElementById("demo");
+      demo.innerHTML = "New <i>content</i> here!";
+      // Sets as HTML, so <i> will make text italic
+      // Output: New content here! (italic)
+    }
+  </script>
+</body>
+</html>

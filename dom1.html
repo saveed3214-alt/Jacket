@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .big {
+      font-size: 30px;
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+  <p id="text3" class="big">I have a class right now.</p>
+  <button onclick="removeClass()">Remove Class</button>
+
+  <script>
+    function removeClass() {
+      document.getElementById("text3").classList.remove("big");
+    }
+  </script>
+</body>
+</html>

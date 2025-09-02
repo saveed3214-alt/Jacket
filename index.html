@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JacketHub - Premium Jackets</title>
+  <style>
+  
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #fafafa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+  
+    header {
+      background: #1f1f1f;
+      color: #fff;
+      padding: 15px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff9800;
+    }
+
+  
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), 
+                  url("./Images/BG\ PIC.jpg") no-repeat center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+
+    .btn {
+      background: #ff9800;
+      color: #fff;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 500;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover {
+      background: #e38900;
+      transform: translateY(-3px);
+    }
+
+  
+    .products {
+      padding: 60px 50px;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #222;
+      text-transform: uppercase;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      padding: 15px;
+    }
+
+    .card p {
+      padding: 0 15px 25px;
+      color: #666;
+    }
+
+    .about {
+      background: #1f1f1f;
+      color: #fff;
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #ddd;
+    }
+
+
+    .signup {
+      background: #fff3e0;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .signup h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #333;
+      text-transform: uppercase;
+    }
+
+    .signup p {
+      margin-bottom: 25px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .signup form {
+      max-width: 450px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .signup input {
+      padding: 12px 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .signup input:focus {
+      border-color: #ff9800;
+      box-shadow: 0 0 6px rgba(255,152,0,0.4);
+    }
+
+    .signup button {
+      background: #ff9800;
+      color: #fff;
+      padding: 14px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .signup button:hover {
+      background: #e38900;
+    }
+
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      border-top: 1px solid #333;
+    }
+
+    footer a {
+      color: #ff9800;
+    }
+
+  </style>
+</head>
+<body>
+  <header> 
+   <div class="logo">
+    <img src="./jacket2.webp" alt="" height="90px" width="200px">
+   </div>
+   <h1>JacketHub</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#signup">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="hero" id="home">
+    <h2>Premium Jackets Collection</h2>
+    <p>Where fashion meets comfort. Discover our exclusive jackets designed for every season and style.</p>
+    <a href="#products"><button class="btn">Shop Now</button></a>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Our Jackets</h2>
+    <div class="product-grid">
+      <div class="card">
+        <img src="./Leather Jacket.jfif" alt="Leather Jacket">
+        <h3>Leather Jacket</h3>
+        <p>Classic premium leather for timeless style & durability.</p>
+      </div>
+      <div class="card">
+        <img src="./Winter Jacket.jfif" alt="Winter Jacket">
+        <h3>Winter Jacket</h3>
+        <p>Stay warm even in extreme cold with our insulated designs.</p>
+      </div>
+      <div class="card">
+        <img src="./Denim Jacket.jpg" alt="Denim Jacket">
+        <h3>Denim Jacket</h3>
+        <p>Everyday comfort with a modern, stylish denim look.</p>
+      </div>
+      <div class="card">
+        <img src="./Bomber Jacket.jfif" alt="Bomber Jacket">
+        <h3>Bomber Jacket</h3>
+        <p>Lightweight and trendy bomber jacket for casual wear.</p>
+      </div>
+      <div class="card">
+        <img src="/Sweater Jacket.jpg" alt="Sweater Jacket">
+        <h3>Sweater Jacket</h3>
+        <p>Soft and cozy sweater jacket for everyday comfort.</p>
+      </div>
+      <div class="card">
+        <img src="/Puffer Jacket.webp" alt="Puffer Jacket">
+        <h3>Puffer Jacket</h3>
+        <p>Stylish insulated puffer jacket for maximum warmth.</p>
+      </div>
+      <div class="card">
+        <img src="/Hoodie Jacket.webp" alt="Hoodie Jacket">
+        <h3>Hoodie Jacket</h3>
+        <p>Casual hoodie jacket for a laid-back and cozy style.</p>
+      </div>
+      <div class="card">
+        <img src="/Zipper Jacket.jfif" alt="Zipper Jacket">
+        <h3>Zipper Jacket</h3>
+        <p>Stylish zipper jacket combining function with fashion.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>At JacketHub, we believe jackets are not just outerwear — they’re a statement. Our collection combines elegance, comfort, and durability to suit every occasion. Whether you’re braving the cold or making a fashion statement, JacketHub has your back.</p>
+  </section>
+
+  <section class="signup" id="signup">
+    <h2>Join JacketHub</h2>
+    <p>Sign up to get exclusive offers, new arrivals, and style updates directly to your inbox.</p>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 JacketHub. All rights reserved. | Designed by <a href="#">YourName</a></p>
+  </footer>
+</body>
+</html>

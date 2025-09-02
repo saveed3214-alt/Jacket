@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<style>
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #3c2f2f;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            display: flex;
+            height: 110px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+            margin-top: 28px;
+            margin-left: 30px;
+            font-size: larger;
+            font-weight: 750;
+        }
+
+        nav a:hover {
+            color: #e6b800;
+        }
+
+        .menu-section {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .menu-section h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #3c2f2f;
+        }
+
+        .menu-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        .menu-item {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 1rem;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .menu-item h3 {
+            color: #3c2f2f;
+            margin-bottom: 0.5rem;
+        }
+
+        .menu-item p {
+            color: #555;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .menu-item .price {
+            font-weight: bold;
+            color: #e6b800;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .menu-item {
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .menu-section {
+                padding: 1rem;
+            }
+
+            .menu-item {
+                width: 100%;
+            }
+        }
+        img{
+            height: 70px;
+            margin-right: 620px;
+        }
+        .nescafe{
+            margin-left: 480px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        /* About Section */
+.about-section {
+    padding: 4rem 2rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #e4002b;
+}
+
+.about-section p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 4rem 2rem;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #e4002b;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    background-color: #e4002b;
+    color: white;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #c30023;
+}
+
+/* Footer */
+footer {
+    background-color: #e4002b;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+</style>
+</head>
+<body>
+    <header>
+        <img src="./image/nestle_logo.png" alt="">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="menu-section" id="menu">
+        <img class="nescafe" src="./image/nescafe.jpg" alt="">
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="./image/Espresso.webp" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Rich and bold single shot of our signature coffee.</p>
+                <p class="price">$3.50</p>
+            </div>
+            <div class="menu-item">
+                <img src="./image/Cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and a thick foam layer.</p>
+                <p class="price">$4.50</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Tea</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="./image/Green Tea.webp" alt="Green Tea">
+                <h3>Green Tea</h3>
+                <p>Refreshing and light with a subtle grassy flavor.</p>
+                <p class="price">$3.00</p>
+            </div>
+            <div class="menu-item">
+                <img src="./image/Chai Latte.jpg" alt="Chai Latte">
+                <h3>Chai Latte</h3>
+                <p>Spiced black tea blended with steamed milk.</p>
+                <p class="price">$4.00</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Snacks</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="./image/Croissant.jfif" alt="Croissant">
+                <h3>Croissant</h3>
+                <p>Flaky, buttery pastry baked fresh daily.</p>
+                <p class="price">$2.50</p>
+            </div>
+            <div class="menu-item">
+                <img src="./image/Blueberry Muffin.jfif" alt="Muffin">
+                <h3>Blueberry Muffin</h3>
+                <p>Soft and moist with bursts of fresh blueberries.</p>
+                <p class="price">$3.00</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+ <!-- About Section -->
+ <section id="about" class="about-section">
+    <div class="about-content">
+        <h2>About Nestle</h2>
+        <p>Nestlé is a Swiss multinational food and beverage corporation and the world's largest by revenue, founded in 1866 by Henri Nestlé. The company's purpose is to "unlock the power of food to enhance quality of life" and operates in nearly 190 countries with over 2,000 brands, including Nescafé, KitKat, and Purina. Nestlé's diverse product portfolio includes baby food, coffee, confectionery, dairy products, frozen foods, and pet food.</p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 Nestle Clone. All Rights Reserved.</p>
+</footer>

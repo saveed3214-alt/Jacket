@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Now - StyleWear</title>
+  <style>
+    .order-form {
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: auto;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.order-form h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.order-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-form label {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.order-form button {
+  margin-top: 25px;
+  padding: 12px;
+  background: #ff6600;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.order-form button:hover {
+  background: #e65c00;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StyleWear</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <section class="order-form">
+    <h2>Place Your Order</h2>
+    <form action="#" method="POST">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br>
+
+      <label for="phone">Phone Number:</label><br>
+      <input type="tel" id="phone" name="phone" required><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email"><br>
+
+      <label for="address">Shipping Address:</label><br>
+      <textarea id="address" name="address" rows="4" required></textarea><br>
+
+      <label for="product">Select Product:</label><br>
+      <select id="product" name="product" required>
+        <option value="">-- Select --</option>
+        <option value="mens-shirt">Men's Cotton Shirt - ₹799</option>
+        <option value="womens-dress">Women's Summer Dress - ₹1299</option>
+        <option value="kids-tshirt">Kids T-shirt - ₹499</option>
+      </select><br>
+
+      <label for="quantity">Quantity:</label><br>
+      <input type="number" id="quantity" name="quantity" min="1" value="1"><br>
+
+      <label for="payment">Payment Method:</label><br>
+      <select id="payment" name="payment" required>
+        <option value="">-- Select --</option>
+        <option value="cod">Cash on Delivery</option>
+        <option value="online">Online Payment</option>
+      </select><br>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 StyleWear. All rights reserved.</p>
+  </footer>
+  
+</body>
+</html>
